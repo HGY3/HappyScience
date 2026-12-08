@@ -50,3 +50,6 @@ Pubic data.
 ## 06.02.FP
 ## 06.03.CRISPR-Cas9
 
+## Personal Research System
+
+[个人研究系统](PersonalResearchSystem/README.md) · 科研规划、科学问题、Idea、文献、项目索引与持续复盘。
